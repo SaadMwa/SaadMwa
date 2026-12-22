@@ -67,7 +67,7 @@ def main():
         return (f'<text x="{x}" y="{y}" font-family="\'Segoe UI\',Inter,Helvetica,Arial,sans-serif" font-size="{size}" '
                 f'font-weight="{weight}" fill="{fill}" text-anchor="{anchor}">{s}</text>')
 
-    b = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" '
+    b = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" role="img" '
          f'aria-label="{total} public contributions on {active} days in the last year">'
          '<defs><linearGradient id="a" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity=".35"/>'
          '<stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient></defs>'
