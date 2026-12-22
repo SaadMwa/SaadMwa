@@ -1,25 +1,147 @@
+<div align="center">
 
-# 💫 About Me:
-🔭 I’m currently working on:<br>An AI-Powered Store Management SaaS Platform where users can manage products, sales, and tasks using natural language commands like "Add 5 chairs at $50 each."<br><br>👯 I’m looking to collaborate on:<br>Real-world full-stack projects that help me grow. Interested in web applications, AI integration, and anything that solves real problems.<br><br>🤝 I’m looking for help with:<br>- Scaling AI applications for production<br>- Best practices for SaaS architecture<br>- Open source contributions<br><br>🌱 I’m currently learning:<br>- Advanced AI/LLM integration<br>- Cloud deployment (Vercel, AWS)<br>- System design and scalability<br><br>💬 Ask me about:<br>React, Node.js, TypeScript, MongoDB, AI Integration, or how I built a store assistant that understands human language!<br><br>⚡ Fun fact:<br>My AI once tried to delete all my test data before I added the confirmation step. Now it always asks "Are you sure?" — just like a responsible assistant should!
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Saad Tariq, Full-Stack Software Engineer. Building scalable applications, intelligent systems, and software that solves real problems.">
+</picture>
 
+**Full-Stack Software Engineer &nbsp;|&nbsp; Backend & AI Systems &nbsp;|&nbsp; Founder at Tariq & Co. Tech**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/saad-tariq-ab7827336/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saadtariq.dev@gmail.com) 
+[**Portfolio**](https://saad-portfolio-sigma.vercel.app/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/saad-tariq-ab7827336/) &nbsp;·&nbsp; [**Email**](mailto:saadtariq.dev@gmail.com) &nbsp;·&nbsp; [**Résumé**](https://saad-portfolio-sigma.vercel.app/Saad-Tariq-Resume.pdf)
 
-# 💻 Tech Stack:
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SaadMwa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SaadMwa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SaadMwa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SaadMwa&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I build complete products: the interface, the API, the data model and the background work behind them. My main stack is TypeScript, React / Next.js, Node / Express and MongoDB, and I am studying Computer Science alongside it.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+**Jump to:** [Projects](#featured-engineering-projects) · [What I focus on](#what-i-focus-on) · [Toolbox](#toolbox) · [Activity](#github-activity) · [Contact](#lets-connect)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Featured engineering projects
+
+### 1. Client Manager
+
+<img src="assets/card-clientmanager.svg" width="100%" alt="Client Manager architecture: React, security layer, Express API, MongoDB">
+
+**Problem:** freelancers lose track of clients, project hours, deadlines and what each project actually earns.
+
+**What I built:** the whole application, a React front end and a TypeScript / Express API.
+
+- JWT sessions in **HttpOnly cookies**, CSRF checks, CORS allow-list and rate limiting on authentication
+- Clients, notes, projects and time logs modeled in MongoDB, with indexes on project queries
+- Profit metrics per project and a revenue analytics view
+- Unit tests for auth, CSRF and validation, plus a Playwright end-to-end suite
+
+`TypeScript` `React` `TanStack Query` `Zod` `Express` `MongoDB` `Playwright`
+
+**[Live demo](https://client-manager-frontend-vwyz.vercel.app)** · **[Frontend code](https://github.com/SaadMwa/ClientManager-frontend)** · **[Backend code](https://github.com/SaadMwa/ClientManager-Backend)**
+
+<details><summary>Interface preview (demo data)</summary><br>
+<img src="assets/preview-clientmanager.png" width="100%" alt="Client Manager dashboard showing demo data">
+</details>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SaadMwa&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 2. VidaAI, question paper generator
+
+<img src="assets/card-vidaai.svg" width="100%" alt="VidaAI pipeline: Next.js, Express, BullMQ and Redis, LLM, Socket.IO">
+
+**Problem:** writing structured question papers by hand is slow, and model calls are too slow and unreliable to run inside a web request.
+
+**What I built:** the Next.js front end, the Express API, a separate queue worker and the LLM layer.
+
+- Generation runs as a **BullMQ job**, with status kept in Redis and progress pushed over Socket.IO (Redis adapter)
+- **Provider fallback** from OpenAI to Gemini, with timeouts and a prompt-hash response cache
+- Model output is validated and normalized before it is saved
+- Finished papers export to PDF
+
+`Next.js` `TypeScript` `Express` `MongoDB` `Redis` `BullMQ` `Socket.IO` `Gemini API`
+
+**[Source code](https://github.com/SaadMwa/Vida_AI-)**
+
+<details><summary>Interface preview</summary><br>
+<img src="assets/preview-vidaai.png" width="100%" alt="VidaAI assignments screen">
+</details>
+
+---
+
+### 3. AI Business Management Platform
+
+<img src="assets/card-business-ai.svg" width="100%" alt="Command flow: plain English, intent and plan, governor, executor, MongoDB">
+
+**Problem:** small stores juggle products, customers, sales and tasks across screens. Here they can also be managed in plain English.
+
+**What I built:** the React app, the Express API and the command pipeline between the model and the database.
+
+- Commands pass through **intent detection, planning and a governance step** before anything runs
+- Low-confidence requests are refused, and high-risk actions require confirmation
+- JWT authentication, role checks and a dedicated rate limiter for AI requests
+- Sales and customer analytics built with MongoDB aggregation pipelines
+
+`TypeScript` `React` `Express` `MongoDB` `Gemini API`
+
+**[Frontend code](https://github.com/SaadMwa/AI-SaaS-Business-Management-Frontend)** · **[Backend code](https://github.com/SaadMwa/AI-SaaS-Business-Management-Backend)**
+
+<details><summary>Interface preview</summary><br>
+<img src="assets/preview-business-ai.png" width="100%" alt="Business management dashboard">
+</details>
+
+---
+
+### 4. SMTP Classifier
+
+<img src="assets/card-smtp.svg" width="100%" alt="Mail flow: Haraka, classification plugin, local LLM, tagged header, upstream relay">
+
+**Problem:** incoming business mail (quote requests, invoices, booking confirmations) needs sorting before it reaches the next system.
+
+**What I built:** a Haraka SMTP plugin that classifies each message with a locally hosted model and adds a header before relaying it.
+
+- **Circuit breaker**, timeouts, retries and a fallback model, so a slow model is contained
+- Result caching, per-connection rate limiting and Prometheus metrics
+- Docker Compose setup with integration, failure and performance test scripts
+
+`Node.js` `Haraka` `Ollama` `Docker` `Prometheus`
+
+**[Source code](https://github.com/SaadMwa/SMTP)**
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## What I focus on
+
+| Capability | Where to see it |
+|---|---|
+| End-to-end web applications | [Client Manager](https://github.com/SaadMwa/ClientManager-Backend): UI, API, database, tests |
+| API design and application structure | [Client Manager API](https://github.com/SaadMwa/ClientManager-Backend/tree/HEAD/src): routes, controllers, middleware, models |
+| Authentication and authorization | Cookie sessions and CSRF in Client Manager, role checks in the Business Platform |
+| Data modeling | Indexed per-user models and aggregation pipelines |
+| Real-time communication | [Socket.IO progress updates](https://github.com/SaadMwa/Vida_AI-/tree/HEAD/backend/src/socket) in VidaAI |
+| Background and asynchronous work | [BullMQ worker](https://github.com/SaadMwa/Vida_AI-/blob/HEAD/backend/src/queue/worker.ts) in VidaAI |
+| Practical AI integration | [Governed agent pipeline](https://github.com/SaadMwa/AI-SaaS-Business-Management-Backend/tree/HEAD/src/agent-core), provider fallback, local LLMs |
+| Deployment and infrastructure | Vercel deployments, Docker Compose and metrics in the SMTP Classifier |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Toolbox
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg">
+  <img src="assets/stack.svg" width="100%" alt="Languages: JavaScript, TypeScript, Python. Frontend: React, Next.js, HTML, CSS, Tailwind CSS. Backend: Node.js, Express.js, REST APIs, JWT authentication, WebSockets. Data: MongoDB, PostgreSQL, Redis, BullMQ. Tools: Docker, Git. AI: Gemini API, LLM integration.">
+</picture>
+
+## Leadership
+
+**Founder & CEO, [Tariq & Co. Tech](https://tariq-co-tech.vercel.app/)**. I lead a technology initiative focused on full-stack development, business applications, CRM and management systems, AI integration and workflow automation.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## GitHub activity
+
+<img src="assets/stats.svg" width="100%" alt="Public contributions over the last year and languages used in the featured projects">
+
+<img src="https://raw.githubusercontent.com/SaadMwa/SaadMwa/output/snake.svg" width="100%" alt="Animation of a snake moving across the contribution graph">
+
+## Let's connect
+
+Interested in discussing engineering opportunities, software projects, or collaboration? Let's connect.
+
+**[saadtariq.dev@gmail.com](mailto:saadtariq.dev@gmail.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/saad-tariq-ab7827336/) &nbsp;·&nbsp; [Portfolio](https://saad-portfolio-sigma.vercel.app/) &nbsp;·&nbsp; [GitHub](https://github.com/SaadMwa)
